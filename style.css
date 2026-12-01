@@ -1320,4 +1320,65 @@ body.modal-open {
     grid-template-columns: 1fr;
   }
 }
+ 
+/* INTERACTIVE SKILLS */
+
+.skill-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill-btn {
+  cursor: pointer;
+  border: 1px solid rgba(220, 235, 190, 0.25);
+  background: transparent;
+  color: #dce5d0;
+  padding: 13px 20px;
+  font: inherit;
+  transition: 0.25s ease;
+}
+
+.skill-btn:hover,
+.skill-btn.active {
+  background: #c7d99b;
+  color: #101510;
+  border-color: #c7d99b;
+  transform: translateY(-3px);
+}
+
+.skill-description {
+  margin-top: 35px;
+  padding: 28px;
+  border: 1px solid rgba(220, 235, 190, 0.2);
+  background: rgba(255, 255, 255, 0.025);
+  min-height: 150px;
+}
+
+.skill-description-label {
+  color: #a8bc83;
+  font: 10px monospace;
+  letter-spacing: 2px;
+}
+
+.skill-description h3 {
+  margin: 15px 0 10px;
+  font-size: 25px;
+}
+
+.skill-description p {
+  color: #b8c0b3;
+  line-height: 1.8;
+  max-width: 650px;
+}
+
+@media (max-width: 600px) {
+  .skill-description {
+    padding: 20px;
+  }
+
+  .skill-btn {
+    padding: 10px 14px;
+  }
+}
 }
