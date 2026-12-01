@@ -1380,5 +1380,76 @@ body.modal-open {
   .skill-btn {
     padding: 10px 14px;
   }
+
+  
+/* LEARN SKILLS - FIXED DESIGN */
+
+.skill-cloud {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    align-items: center;
+    gap: 12px !important;
+    width: 100%;
+    margin: 35px auto !important;
+}
+
+.skill-cloud .skill-btn {
+    background: transparent !important;
+    color: #dce5d0 !important;
+    border: 1px solid #657858 !important;
+    padding: 12px 22px !important;
+    border-radius: 3px !important;
+    font-family: inherit !important;
+    font-size: 13px !important;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.skill-cloud .skill-btn:hover,
+.skill-cloud .skill-btn.active {
+    background: #c5d69b !important;
+    color: #172017 !important;
+    border-color: #c5d69b !important;
+    transform: translateY(-3px);
+}
+
+.skill-description {
+    display: block !important;
+    width: min(700px, 90%) !important;
+    min-height: 170px;
+    margin: 30px auto 50px !important;
+    padding: 30px !important;
+    box-sizing: border-box;
+    background: rgba(255,255,255,0.025) !important;
+    border: 1px solid rgba(197,214,155,0.25) !important;
+    text-align: left;
+    color: #e2e8dc !important;
+}
+
+.skill-description-label {
+    color: #a8bc83 !important;
+    font-family: monospace;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.skill-description h3 {
+    color: #d5e4b1 !important;
+    font-size: 25px;
+    margin: 15px 0 !important;
+}
+
+.skill-description p {
+    color: #bdc7b7 !important;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+@media(max-width:600px) {
+    .skill-description {
+        padding: 20px !important;
+    }
 }
 }
