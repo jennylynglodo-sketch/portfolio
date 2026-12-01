@@ -334,7 +334,73 @@ mainNav?.querySelectorAll("a").forEach(link => {
     menuToggle?.setAttribute("aria-expanded", "false");
 
     if (menuToggle) {
-      menuToggle.textContent = "☰";
+      menuToggle.textContent = "☰";     
     }
   });
+
+// INTERACTIVE LEARN SKILLS
+
+const skillDetails = {
+  java: {
+    title: "Java",
+    description: "I use Java to practice programming fundamentals, object-oriented programming, logical thinking, and problem-solving through coding activities and software exercises."
+  },
+
+  html: {
+    title: "HTML",
+    description: "I use HTML to create the structure of websites, organize content, and build the different sections and elements of web pages."
+  },
+
+  css: {
+    title: "CSS",
+    description: "I use CSS to design and style websites by working with colors, typography, layouts, spacing, and responsive page designs."
+  },
+
+  javascript: {
+    title: "JavaScript",
+    description: "I use JavaScript to add interactive features to websites, handle user actions, and make web pages more dynamic."
+  },
+
+  firebase: {
+    title: "Firebase",
+    description: "I have explored Firebase as a backend platform for supporting application data and connecting app features to online services."
+  },
+
+  sql: {
+    title: "SQL",
+    description: "I use SQL concepts to understand how data is organized, stored, retrieved, and managed in relational databases."
+  },
+
+  python: {
+    title: "Python",
+    description: "I use Python for programming exercises and application development, including exploring computer vision and AI-related projects."
+  },
+
+  infinityfree: {
+    title: "InfinityFree",
+    description: "I use InfinityFree as a free web hosting platform to publish and test websites online."
+  }
+
+const skillButtons = document.querySelectorAll(".skill-btn");
+const skillTitle = document.getElementById("skillTitle");
+const skillText = document.getElementById("skillText");
+
+skillButtons.forEach(button => {
+  button.addEventListener("click", () => {
+    const selectedSkill = button.dataset.skill;
+    const details = skillDetails[selectedSkill];
+
+    if (!details) return;
+
+    skillButtons.forEach(item => {
+      item.classList.remove("active");
+    });
+
+    button.classList.add("active");
+
+    skillTitle.textContent = details.title;
+    skillText.textContent = details.description;
+  });
+});
+
 });
