@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101510">
+  <title>Jenny Lyn Glodo — Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <div class="grain"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home">J<span>•</span>G</a>
+
+    <nav class="main-nav">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#projects">Projects <sup>07</sup></a>
+      <a class="nav-link" href="#skills">Skills</a>
+      <a class="nav-link" href="#contact">Contact</a>
+    </nav>
+
+    <a class="header-availability" href="#contact">
+      <i></i> OPEN TO OPPORTUNITIES
+    </a>
+
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+
+    <!-- HOME -->
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="kicker">
+          <span>PORTFOLIO / 2026</span>
+          <span>COMPUTER ENGINEERING</span>
+        </p>
+
+        <p class="hello">HELLO, I'M JENNY LYN</p>
+
+        <h1>
+          Curious mind.<br>
+          <em>Creative</em> builder<span class="lime-dot">.</span>
+        </h1>
+
+        <div class="hero-bottom">
+          <p class="hero-description">
+            I explore the space between hardware, software, and design —
+            turning ideas into projects, one experiment at a time.
+          </p>
+          <a class="circle-link" href="#projects">↘</a>
+        </div>
+
+        <div class="hero-meta">
+          <span>BASED IN THE PHILIPPINES</span>
+          <span>ALWAYS LEARNING / ALWAYS BUILDING</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="portrait-frame">
+          <img src="profile.png" alt="Jenny Lyn Glodo">
+          <span class="portrait-stamp">JENNY<br>LYN<br>GLODO</span>
+        </div>
+
+        <div class="visual-caption">
+          <span>FIG. 01 — THE PERSON BEHIND THE PIXELS</span>
+        </div>
+
+        <div class="hero-orbit orbit-one"></div>
+        <div class="hero-orbit orbit-two"></div>
+      </div>
+
+      <div class="hero-index">01 — INTRODUCTION</div>
+    </section>
+
+    <!-- INTRO STRIP -->
+    <div class="marquee-strip">
+      <div class="marquee-track">
+        <span>TECHNOLOGY</span>
+        <span>DESIGN</span>
+        <span>EXPERIMENTATION</span>
+        <span>IDEAS INTO REALITY</span>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="about section-wrap" id="about">
+      <div class="section-label">
+        <span>01 / ABOUT</span>
+        <span>A LITTLE CONTEXT</span>
+      </div>
+
+      <div class="about-grid">
+        <h2>
+          Not just learning<br>
+          how things work.<br>
+          <em>Making them work.</em>
+        </h2>
+
+        <div class="about-copy">
+          <p class="lead">
+            I'm Jenny Lyn Glodo, a Computer Engineering student interested
+            in building useful things with technology.
+          </p>
+
+          <p>
+            I enjoy exploring both sides of computing — from electronics
+            and microcontrollers to websites, interfaces, and software.
+            My projects are part of how I learn: try an idea, solve a
+            problem, improve the result, and keep going.
+          </p>
+
+          <a class="text-link" href="resume.pdf" download>
+            DOWNLOAD RESUME <span>↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="about-facts">
+        <div>
+          <span>01</span>
+          <small>FIELD</small>
+          <strong>Computer Engineering</strong>
+        </div>
+
+        <div>
+          <span>02</span>
+          <small>INTERESTS</small>
+          <strong>Hardware · Software · UI/UX</strong>
+        </div>
+
+        <div>
+          <span>03</span>
+          <small>APPROACH</small>
+          <strong>Learn by building</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects section-wrap" id="projects">
+      <div class="section-label">
+        <span>02 / SELECTED WORK</span>
+        <span>AN ONGOING COLLECTION</span>
+      </div>
+
+      <div class="projects-heading">
+        <h2>Ideas in<br><em>progress.</em></h2>
+        <p>
+          A collection of school work, experiments, and digital spaces
+          I've helped bring to life. Select a project to explore its gallery.
+        </p>
+      </div>
+
+      <div class="project-grid">
+
+        <!-- VIRTUAL PET -->
+        <article class="project-card project-feature"
+          data-project="virtual-pet" tabindex="0">
+          <div class="project-image pet-image">
+            <img src="v.jpg" alt="Virtual Pet project">
+            <span class="image-counter">01 / 07</span>
+            <span class="image-arrow">↗</span>
+            <span class="image-caption">A LITTLE DIGITAL COMPANION</span>
+          </div>
+
+          <div class="project-info">
+            <div>
+              <span class="project-type">EMBEDDED SYSTEMS · ESP32</span>
+              <h3>Virtual Pet</h3>
+            </div>
+            <p>
+              A tiny digital friend with colorful expressions,
+              animations, and interactive behavior.
+            </p>
+          </div>
+        </article>
+
+        <!-- ARDUINO -->
+        <article class="project-card" data-project="arduino" tabindex="0">
+          <div class="project-image">
+            <img src="arduino.jpg" alt="BEAT SENSE Arduino project">
+            <span class="image-counter">02 / 07</span>
+            <span class="image-arrow">↗</span>
+          </div>
+
+          <div class="project-info">
+            <div>
+              <span class="project-type">HARDWARE · ELECTRONICS</span>
+              <h3>BEAT SENSE: Arduino Projects</h3>
+            </div>
+            <p>
+              Hands-on experiments with microcontrollers
+              and electronic components.
+            </p>
+          </div>
+        </article>
+
+        <!-- LIBRARY -->
+        <article class="project-card" data-project="library" tabindex="0">
+          <div class="project-image">
+            <img src="Brown Elegant Library Presentation.jpg"
+              alt="Library Management project">
+            <span class="image-counter">03 / 07</span>
+            <span class="image-arrow">↗</span>
+          </div>
+
+          <div class="project-info">
+            <div>
+              <span class="project-type">SOFTWARE DEVELOPMENT</span>
+              <h3>Library Management</h3>
+            </div>
+            <p>
+              A software project focused on organizing
+              and managing library information.
+            </p>
+          </div>
+        </article>
+
+        <!-- UI / UX -->
+        <article class="project-card" data-project="uiux" tabindex="0">
+          <div class="project-image">
+            <img src="1.jpg" alt="UI UX design sample">
+            <span class="image-counter">04 / 07</span>
+            <span class="image-arrow">↗</span>
+          </div>
+
+          <div class="project-info">
+            <div>
+              <span class="project-type">INTERFACE DESIGN</span>
+              <h3>UI / UX Designs</h3>
+            </div>
+            <p>
+              Visual explorations, layouts, and interface concepts.
+            </p>
+          </div>
+        </article>
+
+        <!-- UAV -->
+        <article class="project-card" data-project="uav" tabindex="0">
+          <div class="project-image uav-cover">
+            <div class="uav-grid"></div>
+            <span class="uav-label">AERIAL INTELLIGENCE / 05</span>
+            <strong>UAV<span>_AI</span></strong>
+            <small>DISASTER DAMAGE ASSESSMENT</small>
+            <span class="image-arrow">↗</span>
+          </div>
+
+          <div class="project-info">
+            <div>
+              <span class="project-type">ARTIFICIAL INTELLIGENCE · UAV</span>
+              <h3>Disaster Assessment</h3>
+            </div>
+            <p>
+              A proposed aerial damage assessment system
+              supported by AI.
+            </p>
+          </div>
+        </article>
+
+        <!-- DRAWLAB -->
+        <article class="project-card external-card"
+          data-url="https://cheerful-biscotti-075177.netlify.app"
+          tabindex="0">
+          <div class="project-image drawlab-cover">
+            <span class="cover-kicker">A SPACE TO PRACTICE & CREATE</span>
+            <strong>draw<span>lab.</span></strong>
+            <div class="draw-shape"></div>
+            <span class="image-arrow">↗</span>
+          </div>
+
+          <div class="project-info">
+            <div>
+              <span class="project-type">CREATIVE WEB APPLICATION</span>
+              <h3>DrawLab</h3>
+            </div>
+            <p>A drawing-learning platform and creative workspace.</p>
+          </div>
+        </article>
+
+        <!-- BESTIE -->
+        <article class="project-card external-card"
+          data-url="https://resplendent-clafoutis-3f9ab9.netlify.app"
+          tabindex="0">
+          <div class="project-image bestie-cover">
+            <span class="cover-kicker">LEARN HARDWARE. EXPLORE SOFTWARE.</span>
+            <strong>BESTIE<span>+</span></strong>
+            <div class="bestie-rings"></div>
+            <span class="image-arrow">↗</span>
+          </div>
+
+          <div class="project-info">
+            <div>
+              <span class="project-type">EDUCATIONAL WEB APPLICATION</span>
+              <h3>BESTIE</h3>
+            </div>
+            <p>A learning platform for hardware and software concepts.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills section-wrap" id="skills">
+      <div class="section-label">
+        <span>03 / TOOLKIT</span>
+        <span>SKILLS IN DEVELOPMENT</span>
+      </div>
+
+      <div class="skills-layout">
+        <div>
+          <h2>Tools I use.<br><em>Skills I grow.</em></h2>
+          <p>
+            These are technologies I've explored through coursework,
+            experiments, and personal projects. Still learning,
+            always improving.
+          </p>
+        </div>
+
+        <div class="skill-cloud">
+          <span>Java</span>
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <span>Firebase</span>
+          <span>SQL</span>
+          <span>Python</span>
+          <span>InfinityFree</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section-wrap" id="contact">
+      <div class="section-label">
+        <span>04 / CONTACT</span>
+        <span>LET'S CONNECT</span>
+      </div>
+
+      <div class="contact-layout">
+        <h2>Have something<br>in <em>mind?</em></h2>
+
+        <div class="contact-copy">
+          <p>
+            For questions, collaborations, or opportunities,
+            you can find me through the links below.
+          </p>
+          <a class="email-link" id="emailLink" href="#">EMAIL ME ↗</a>
+        </div>
+      </div>
+
+      <div class="social-row">
+        <a id="facebookLink" href="#" target="_blank" rel="noopener">
+          FACEBOOK <span>↗</span>
+        </a>
+        <a id="instagramLink" href="#" target="_blank" rel="noopener">
+          INSTAGRAM <span>↗</span>
+        </a>
+      </div>
+
+      <p class="contact-placeholder">
+        Add your real email and social profile links in script.js to activate these contacts.
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#home">J<span>•</span>G</a>
+    <span>JENNY LYN GLODO © 2026</span>
+    <a href="#home">BACK TO TOP ↑</a>
+  </footer>
+
+  <!-- PROJECT MODAL -->
+  <div class="modal" id="projectModal" aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-modal="true">
+      <button class="modal-close" aria-label="Close">×</button>
+      <p class="modal-kicker" id="modalCategory"></p>
+      <h2 id="modalTitle"></h2>
+      <p id="modalDescription"></p>
+
+      <div class="modal-tools-wrap">
+        <h3>TOOLS &amp; TECHNOLOGIES</h3>
+        <div class="modal-tools" id="modalTools"></div>
+      </div>
+
+      <div class="modal-actions" id="modalActions"></div>
+      <div class="modal-gallery" id="modalGallery"></div>
+    </div>
+  </div>
+
+</body>
+</html>
