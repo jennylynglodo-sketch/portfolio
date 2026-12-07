@@ -1,54 +1,864 @@
 
-<!-- SKILLS -->
-<section class="skills section-wrap" id="skills">
-  <div class="section-label">
-    <span>03 / TOOLKIT</span>
-    <span>SKILLS IN DEVELOPMENT</span>
-  </div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jenny Lyn Glodo | Computer Engineering Portfolio">
 
-  <div class="skills-layout">
-    <div class="skills-intro">
-      <h2>Tools I use.<br><em>Skills I grow.</em></h2>
-      <p>
-        These are technologies and creative tools I have explored
-        through coursework, experiments, and personal projects.
-        Each one represents a skill I continue to develop through
-        practical application and continuous learning.
-      </p>
+    <title>Jenny Lyn Glodo | Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<!-- PRELOADER -->
+<div class="preloader" id="preloader">
+    <span>J.G.</span>
+    <p>CREATING SOMETHING MEANINGFUL</p>
+</div>
+
+<!-- NAVIGATION -->
+<header class="header" id="header">
+    <nav class="navbar container">
+
+        <a href="#home" class="logo">J<span>.</span>G</a>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Open navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#certificates" class="nav-link">Certificates</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <a href="#contact" class="nav-cta">
+            LET'S TALK <span>↗</span>
+        </a>
+
+    </nav>
+</header>
+
+
+<main>
+
+<!-- ================= HOME ================= -->
+
+<section class="hero section" id="home">
+    <div class="container hero-layout">
+
+        <div class="hero-content reveal">
+
+            <div class="availability">
+                <span class="availability-dot"></span>
+                COMPUTER ENGINEERING STUDENT
+            </div>
+
+            <p class="hero-greeting">HELLO, I'M JENNY LYN.</p>
+
+            <h1>
+                Turning ideas<br>
+                into <em>possibilities.</em>
+            </h1>
+
+            <p class="hero-description">
+                A curious mind with an interest in technology,
+                programming, electronics, and creative digital
+                experiences. I enjoy learning how things work
+                and turning what I learn into something useful.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#projects" class="btn-primary">
+                    EXPLORE MY WORK <span>↗</span>
+                </a>
+
+                <a href="#about" class="btn-secondary">
+                    GET TO KNOW ME <span>↓</span>
+                </a>
+            </div>
+
+            <div class="hero-footer-note">
+                <span>BASED IN THE PHILIPPINES</span>
+                <span>LEARN. CREATE. INNOVATE.</span>
+            </div>
+
+        </div>
+
+
+        <div class="hero-visual reveal">
+
+            <div class="hero-image-frame">
+                <div class="frame-decoration"></div>
+
+                <img src="profile.png" alt="Jenny Lyn Glodo">
+
+                <div class="image-stamp">
+                    <span>J.G.</span>
+                    <small>PORTFOLIO<br>2026</small>
+                </div>
+            </div>
+
+            <div class="hero-side-text">
+                COMPUTER ENGINEERING · CREATIVITY · TECHNOLOGY
+            </div>
+
+            <div class="hero-floating-note">
+                <span>✳</span>
+                Always learning something new.
+            </div>
+
+        </div>
+
     </div>
 
-    <div class="skills-content">
-      <div class="skill-cloud">
-        <button class="skill-btn active" data-skill="java">Java</button>
-        <button class="skill-btn" data-skill="html">HTML</button>
-        <button class="skill-btn" data-skill="css">CSS</button>
-        <button class="skill-btn" data-skill="javascript">JavaScript</button>
-        <button class="skill-btn" data-skill="firebase">Firebase</button>
-        <button class="skill-btn" data-skill="sql">SQL</button>
-        <button class="skill-btn" data-skill="python">Python</button>
-        <button class="skill-btn" data-skill="infinityfree">InfinityFree</button>
-        <button class="skill-btn" data-skill="graphic-design">Graphic Design</button>
-        <button class="skill-btn" data-skill="canva">Canva</button>
-        <button class="skill-btn" data-skill="powerpoint">PowerPoint</button>
-      </div>
+    <a href="#about" class="scroll-indicator">
+        <span>SCROLL TO EXPLORE</span>
+        <span class="scroll-arrow">↓</span>
+    </a>
+</section>
 
-      <div class="skill-description" id="skillDescription" aria-live="polite">
-        <span class="skill-description-label">SELECTED SKILL</span>
-        <h3 id="skillTitle">Java</h3>
-        <p id="skillText">
-          Java is a programming language I use to practice object-oriented
-          programming, application logic, and structured problem-solving.
+
+<!-- MOVING TEXT -->
+<div class="marquee">
+    <div class="marquee-track">
+        <span>TECHNOLOGY </span>
+        <span>CREATIVITY </span>
+        <span>INNOVATION </span>
+        <span>PROBLEM SOLVING </span>
+        <span>TECHNOLOGY </span>
+        <span>CREATIVITY </span>
+        <span>INNOVATION </span>
+        <span>PROBLEM SOLVING </span>
+    </div>
+</div>
+
+
+<!-- ================= ABOUT ME ================= -->
+
+<section class="about section container" id="about">
+
+    <div class="section-top reveal">
+        <span class="section-number">01 / ABOUT ME</span>
+        <span class="section-caption">A LITTLE INTRODUCTION</span>
+    </div>
+
+    <div class="about-grid">
+
+        <div class="about-heading reveal">
+            <p class="eyebrow">WHO I AM</p>
+
+            <h2>
+                Curious by nature.<br>
+                <em>Driven by ideas.</em>
+            </h2>
+
+            <div class="about-photo-frame">
+                <img src="profile.png" alt="Portrait of Jenny Lyn Glodo">
+                <span class="photo-label">A WORK IN PROGRESS, ALWAYS.</span>
+            </div>
+        </div>
+
+
+        <div class="about-details reveal">
+
+            <p class="about-lead">
+                I believe that every skill starts with curiosity
+                and every great project starts with the willingness
+                to try.
+            </p>
+
+            <p>
+                I'm Jenny Lyn Glodo, a Computer Engineering student
+                at Westmead International School. I enjoy exploring
+                the connection between hardware and software,
+                developing applications, experimenting with
+                electronics, and creating digital designs.
+            </p>
+
+            <p>
+                I consider myself a continuous learner who enjoys
+                taking on new challenges. Whether I'm writing code,
+                working with electronic components, or designing
+                a website, I value the process of learning,
+                improving, and finding better ways to create.
+            </p>
+
+            <div class="about-interests">
+                <span>Programming</span>
+                <span>Electronics</span>
+                <span>Web Development</span>
+                <span>Creative Design</span>
+                <span>Technology</span>
+            </div>
+
+
+            <!-- EDUCATION -->
+
+            <div class="education">
+                <div class="subsection-heading">
+                    <h3>Education</h3>
+                    <span>MY ACADEMIC JOURNEY</span>
+                </div>
+
+                <div class="education-list">
+
+                    <div class="education-item">
+                        <span class="education-dot"></span>
+                        <div>
+                            <span>COLLEGE</span>
+                            <h4>Westmead International School</h4>
+                            <p>Bachelor of Science in Computer Engineering</p>
+                        </div>
+                    </div>
+
+                    <div class="education-item">
+                        <span class="education-dot"></span>
+                        <div>
+                            <span>SENIOR HIGH SCHOOL</span>
+                            <h4>Palahanan Integrated National High School</h4>
+                        </div>
+                    </div>
+
+                    <div class="education-item">
+                        <span class="education-dot"></span>
+                        <div>
+                            <span>JUNIOR HIGH SCHOOL</span>
+                            <h4>Palahanan Integrated National High School</h4>
+                        </div>
+                    </div>
+
+                    <div class="education-item">
+                        <span class="education-dot"></span>
+                        <div>
+                            <span>ELEMENTARY</span>
+                            <h4>Libato Elementary School</h4>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <a href="resume.pdf" class="resume-button" download>
+                <span>DOWNLOAD MY RESUME</span>
+                <span>↓</span>
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ================= SKILLS ================= -->
+
+<section class="skills section" id="skills">
+
+    <div class="container">
+
+        <div class="section-top reveal">
+            <span class="section-number">02 / MY SKILLS</span>
+            <span class="section-caption">TOOLS, KNOWLEDGE & EXPERIENCE</span>
+        </div>
+
+        <div class="skills-heading reveal">
+            <div>
+                <p class="eyebrow">MY TECHNICAL TOOLKIT</p>
+                <h2>
+                    Things I know.<br>
+                    <em>Things I keep improving.</em>
+                </h2>
+            </div>
+
+            <p>
+                A growing collection of software, hardware,
+                and creative skills developed through school,
+                practice, and project experiences.
+            </p>
+        </div>
+
+
+        <div class="skills-layout reveal">
+
+            <!-- SKILL CATEGORIES -->
+
+            <div class="skill-categories">
+
+                <button class="skill-category active" data-category="programming">
+                    <span>01</span>
+                    Programming
+                    <span class="category-arrow">↗</span>
+                </button>
+
+                <button class="skill-category" data-category="web">
+                    <span>02</span>
+                    Web Development
+                    <span class="category-arrow">↗</span>
+                </button>
+
+                <button class="skill-category" data-category="hardware">
+                    <span>03</span>
+                    Hardware & Embedded
+                    <span class="category-arrow">↗</span>
+                </button>
+
+                <button class="skill-category" data-category="software">
+                    <span>04</span>
+                    Software & Tools
+                    <span class="category-arrow">↗</span>
+                </button>
+
+                <button class="skill-category" data-category="creative">
+                    <span>05</span>
+                    Creative Skills
+                    <span class="category-arrow">↗</span>
+                </button>
+
+            </div>
+
+
+            <!-- SKILL INFORMATION -->
+
+            <div class="skill-panel" aria-live="polite">
+
+                <span class="skill-panel-label" id="skillCategory">
+                    PROGRAMMING
+                </span>
+
+                <h3 id="skillTitle">Programming Languages</h3>
+
+                <p id="skillDescription">
+                    Programming involves writing instructions that
+                    allow computers to perform tasks and solve problems.
+                    It develops logical thinking and provides the
+                    foundation for building software applications.
+                </p>
+
+                <div class="skill-info-grid">
+
+                    <div>
+                        <span>TOOLS / TECHNOLOGIES</span>
+                        <p id="skillTools">Java · Python · C++</p>
+                    </div>
+
+                    <div>
+                        <span>EXAMPLES</span>
+                        <p id="skillExamples">
+                            Basic programs, logic operations,
+                            and application development.
+                        </p>
+                    </div>
+
+                    <div class="skill-usage">
+                        <span>WHERE I USED IT</span>
+                        <p id="skillUsage">
+                            Academic programming activities
+                            and software development projects.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="skill-panel-footer">
+                    <span>CONTINUOUS LEARNING</span>
+                    <span>✳</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- SOFTWARE AND HARDWARE TOOL TAGS -->
+
+        <div class="toolkit reveal">
+
+            <div class="toolkit-column">
+                <p class="eyebrow">SOFTWARE</p>
+                <div class="tool-tags">
+                    <span>VS Code</span>
+                    <span>Arduino IDE</span>
+                    <span>GitHub</span>
+                    <span>Canva</span>
+                    <span>CapCut</span>
+                    <span>Microsoft Office</span>
+                    <span>Firebase</span>
+                </div>
+            </div>
+
+            <div class="toolkit-column">
+                <p class="eyebrow">HARDWARE & TECHNOLOGY</p>
+                <div class="tool-tags">
+                    <span>ESP32</span>
+                    <span>Arduino</span>
+                    <span>OLED Display</span>
+                    <span>Sensors</span>
+                    <span>Electronic Components</span>
+                    <span>Drone Technology</span>
+                    <span>Jetson</span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ================= PROJECTS ================= -->
+
+<section class="projects section container" id="projects">
+
+    <div class="section-top reveal">
+        <span class="section-number">03 / SELECTED PROJECTS</span>
+        <span class="section-caption">A COLLECTION OF MY WORK</span>
+    </div>
+
+    <div class="projects-heading reveal">
+
+        <div>
+            <p class="eyebrow">BUILT THROUGH CURIOSITY</p>
+            <h2>
+                From concept<br>
+                to <em>creation.</em>
+            </h2>
+        </div>
+
+        <p>
+            Every project represents an opportunity to learn,
+            experiment, and apply what I know. Explore some of
+            the work I've developed through academic and
+            personal experiences.
         </p>
 
-        <div class="skill-examples">
-          <span class="skill-examples-label">PRACTICAL APPLICATIONS</span>
-          <ul id="skillExamples">
-            <li>Developing basic console-based applications</li>
-            <li>Creating simple management system exercises</li>
-            <li>Applying conditions, loops, methods, and classes</li>
-          </ul>
-        </div>
-      </div>
     </div>
-  </div>
+
+
+    <!-- BENTO PROJECT GALLERY -->
+
+    <div class="bento-grid">
+
+
+        <!-- PROJECT 01: VIRTUAL PET -->
+
+        <article class="project-card project-featured reveal"
+            data-project="virtual-pet" tabindex="0">
+
+            <div class="project-media">
+                <img src="1.jpg" alt="ESP32 Virtual Pet project">
+
+                <span class="project-index">PROJECT 01</span>
+                <span class="project-arrow">↗</span>
+            </div>
+
+            <div class="project-info">
+                <div>
+                    <span>EMBEDDED SYSTEMS · ESP32</span>
+                    <h3>ESP32 Virtual Pet</h3>
+                </div>
+                <p>Interactive digital pet simulator</p>
+            </div>
+
+        </article>
+
+
+        <!-- PROJECT 02: BEAT SENSE -->
+
+        <article class="project-card reveal"
+            data-project="beatsense" tabindex="0">
+
+            <div class="project-media">
+                <img src="arduino.jpg" alt="Arduino project">
+
+                <span class="project-index">PROJECT 02</span>
+                <span class="project-arrow">↗</span>
+            </div>
+
+            <div class="project-info">
+                <div>
+                    <span>ARDUINO · ELECTRONICS</span>
+                    <h3>BEAT SENSE</h3>
+                </div>
+                <p>Arduino-based project</p>
+            </div>
+
+        </article>
+
+
+        <!-- PROJECT 03: LIBRARY -->
+
+        <article class="project-card reveal"
+            data-project="library" tabindex="0">
+
+            <div class="project-media">
+                <img src="Brown Elegant Library Presentation.png"
+                    alt="Library Management project">
+
+                <span class="project-index">PROJECT 03</span>
+                <span class="project-arrow">↗</span>
+            </div>
+
+            <div class="project-info">
+                <div>
+                    <span>SOFTWARE DEVELOPMENT</span>
+                    <h3>Library Management</h3>
+                </div>
+                <p>Library information management</p>
+            </div>
+
+        </article>
+
+
+        <!-- PROJECT 04: UI UX -->
+
+        <article class="project-card reveal"
+            data-project="uiux" tabindex="0">
+
+            <div class="project-media">
+                <img src="2.jpg" alt="UI and UX design projects">
+
+                <span class="project-index">PROJECT 04</span>
+                <span class="project-arrow">↗</span>
+            </div>
+
+            <div class="project-info">
+                <div>
+                    <span>CREATIVE DESIGN</span>
+                    <h3>UI / UX Designs</h3>
+                </div>
+                <p>Interface concepts and layouts</p>
+            </div>
+
+        </article>
+
+
+        <!-- PROJECT 05: DRONE -->
+
+        <article class="project-card project-featured reveal"
+            data-project="drone" tabindex="0">
+
+            <div class="project-media video-media">
+
+                <video autoplay muted loop playsinline preload="metadata">
+                    <source src="simulation.mp4" type="video/mp4">
+                </video>
+
+                <span class="project-index">PROJECT 05</span>
+                <span class="project-arrow">↗</span>
+
+            </div>
+
+            <div class="project-info">
+                <div>
+                    <span>ARTIFICIAL INTELLIGENCE · UAV</span>
+                    <h3>AI Post-Disaster Assessment Drone</h3>
+                </div>
+                <p>AI-assisted disaster damage assessment</p>
+            </div>
+
+        </article>
+
+
+        <!-- PROJECT 06: DRAWLAB -->
+
+        <article class="project-card reveal"
+            data-project="drawlab" tabindex="0">
+
+            <div class="project-media">
+                <img src="3.jpg" alt="DrawLab project">
+
+                <span class="project-index">PROJECT 06</span>
+                <span class="project-arrow">↗</span>
+            </div>
+
+            <div class="project-info">
+                <div>
+                    <span>CREATIVE APPLICATION</span>
+                    <h3>DrawLab</h3>
+                </div>
+                <p>Digital creative project</p>
+            </div>
+
+        </article>
+
+
+        <!-- PROJECT 07: BESTIE -->
+
+        <article class="project-card reveal"
+            data-project="bestie" tabindex="0">
+
+            <div class="project-media">
+                <img src="4.jpg" alt="BESTIE project">
+
+                <span class="project-index">PROJECT 07</span>
+                <span class="project-arrow">↗</span>
+            </div>
+
+            <div class="project-info">
+                <div>
+                    <span>EDUCATIONAL APPLICATION</span>
+                    <h3>BESTIE</h3>
+                </div>
+                <p>Educational technology project</p>
+            </div>
+
+        </article>
+
+    </div>
+
+
+    <!-- PROJECT DETAIL MODAL -->
+
+    <div class="project-modal" id="projectModal" aria-hidden="true">
+
+        <div class="modal-overlay" id="modalOverlay"></div>
+
+        <div class="modal-content" role="dialog"
+            aria-modal="true" aria-labelledby="modalTitle">
+
+            <button class="modal-close" id="modalClose"
+                aria-label="Close project details">×</button>
+
+            <span class="modal-category" id="modalCategory"></span>
+
+            <h2 id="modalTitle">Project Title</h2>
+
+            <p id="modalDescription"></p>
+
+            <div class="modal-tools">
+                <span>TOOLS & TECHNOLOGIES</span>
+                <div id="modalTools"></div>
+            </div>
+
+            <div class="modal-gallery" id="modalGallery"></div>
+
+            <a href="#" id="modalProjectLink" class="modal-demo" hidden>
+                VIEW PROJECT / DEMO ↗
+            </a>
+
+        </div>
+    </div>
+
 </section>
+
+
+<!-- ================= CERTIFICATES ================= -->
+
+<section class="certificates section" id="certificates">
+
+    <div class="container">
+
+        <div class="section-top reveal">
+            <span class="section-number">04 / CERTIFICATES</span>
+            <span class="section-caption">ACHIEVEMENTS & DEVELOPMENT</span>
+        </div>
+
+        <div class="certificate-heading reveal">
+            <div>
+                <p class="eyebrow">MILESTONES ALONG THE WAY</p>
+                <h2>
+                    Every experience<br>
+                    <em>counts.</em>
+                </h2>
+            </div>
+
+            <p>
+                A space for certificates, seminars, training,
+                and other achievements gained throughout my
+                academic and personal development.
+            </p>
+        </div>
+
+
+        <div class="certificate-grid reveal" id="certificateGrid">
+
+            <div class="certificate-placeholder">
+                <span>✳</span>
+                <h3>More achievements coming soon.</h3>
+                <p>
+                    Certificates and other accomplishments
+                    will be displayed here.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+
+<section class="contact section" id="contact">
+
+    <div class="container">
+
+        <div class="section-top reveal">
+            <span class="section-number">05 / CONTACT</span>
+            <span class="section-caption">LET'S CONNECT</span>
+        </div>
+
+        <div class="contact-heading reveal">
+            <p class="eyebrow">HAVE A PROJECT OR AN IDEA?</p>
+
+            <h2>
+                Let's make<br>
+                something <em>happen.</em>
+            </h2>
+
+            <p>
+                Whether it's a project, collaboration, opportunity,
+                or simply a conversation about technology,
+                I'd be happy to hear from you.
+            </p>
+        </div>
+
+
+        <div class="contact-layout reveal">
+
+            <!-- CONTACT INFORMATION -->
+
+            <div class="contact-information">
+
+                <h3>Find me here.</h3>
+
+                <a href="mailto:jennylynglodo@gmail.com" class="contact-link">
+                    <span class="contact-icon">@</span>
+                    <span>
+                        <small>EMAIL</small>
+                        <strong>jennylynglodo@gmail.com</strong>
+                    </span>
+                    <span class="contact-arrow">↗</span>
+                </a>
+
+                <a href="https://www.facebook.com/JLG111126" target="_blank"
+                    rel="noopener noreferrer" class="contact-link">
+                    <span class="contact-icon">f</span>
+                    <span>
+                        <small>FACEBOOK</small>
+                        <strong>Visit my Facebook</strong>
+                    </span>
+                    <span class="contact-arrow">↗</span>
+                </a>
+
+                <a href="https://www.instagram.com/jxnnuinelyme/" target="_blank"
+                    rel="noopener noreferrer" class="contact-link">
+                    <span class="contact-icon">◎</span>
+                    <span>
+                        <small>INSTAGRAM</small>
+                        <strong>Visit my Instagram</strong>
+                    </span>
+                    <span class="contact-arrow">↗</span>
+                </a>
+
+                <div class="contact-note">
+                    <span>✳</span>
+                    <p>Open to new connections and opportunities.</p>
+                </div>
+
+            </div>
+
+
+            <!-- MESSAGE FORM -->
+
+            <div class="contact-form-wrapper">
+
+                <div class="form-heading">
+                    <span>01 — SEND A MESSAGE</span>
+                    <h3>Drop me a line.</h3>
+                    <p>Fill out the form and tell me what's on your mind.</p>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="senderName">YOUR NAME</label>
+                            <input type="text" id="senderName"
+                                name="name" placeholder="Enter your name"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="senderEmail">YOUR EMAIL</label>
+                            <input type="email" id="senderEmail"
+                                name="email" placeholder="Enter your email"
+                                required>
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+                        <label for="messageSubject">SUBJECT</label>
+                        <input type="text" id="messageSubject"
+                            name="subject" placeholder="What is this about?"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="senderMessage">YOUR MESSAGE</label>
+                        <textarea id="senderMessage" name="message"
+                            rows="5" placeholder="Write your message here..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="send-button">
+                        SEND MESSAGE <span>↗</span>
+                    </button>
+
+                    <p class="form-status" id="formStatus" aria-live="polite">
+                        Your message will be sent through the connected email service.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="container footer-content">
+
+        <a href="#home" class="logo">J<span>.</span>G</a>
+
+        <p>DESIGNED & DEVELOPED BY JENNY LYN GLODO</p>
+
+        <a href="#home" class="back-top">
+            BACK TO TOP ↑
+        </a>
+
+    </div>
+
+    <div class="footer-bottom">
+        <span>© 2026 ALL RIGHTS RESERVED.</span>
+        <span>MADE WITH CURIOSITY AND CREATIVITY.</span>
+    </div>
+
+</footer>
+
+</body>
+</html>
